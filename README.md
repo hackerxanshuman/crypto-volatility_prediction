@@ -4,8 +4,7 @@ Forecasts the next 7 days of price volatility for cryptocurrencies from daily OH
 
 **Test result:** GradientBoosting, MAE 0.0158, RMSE 0.0265, R² 0.31. MAE is 16% lower than repeating the last 7 days. See limitations in the [final report](reports/final_report.md).
 
-[Live demo][crypto-volatilityprediction-hism8jet7wcfegrkygkhz6
-.streamlit.app]
+[Live Demo](https://crypto-volatilityprediction-hism8jet7wcfegrkygkhz6.streamlit.app)
 
 ## Project structure
 ```
